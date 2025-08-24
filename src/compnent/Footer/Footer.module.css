@@ -1,0 +1,119 @@
+.flight_footer {
+  background: linear-gradient(to bottom, #b3e5fc, #e1f5fe);
+  color: #003366;
+  font-family: "Segoe UI", sans-serif;
+  padding-top: 2rem;
+}
+
+.footer_top {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  max-width: 1200px;
+  margin: auto;
+  padding: 0 1rem;
+  gap: 2rem;
+}
+
+.footer_brand {
+  flex: 1 1 250px;
+}
+
+.footer_brand h2 {
+  color: #01579b;
+}
+
+.footerlinks {
+  flex: 1 1 200px;
+}
+
+.footer_links h4 {
+  margin-bottom: 0.8rem;
+}
+
+.footer_links ul {
+  list-style: none;
+  padding: 0;
+}
+
+.footer_links li {
+  margin-bottom: 0.5rem;
+}
+
+.footer_links a {
+  text-decoration: none;
+  color: #01579b;
+  transition: color 0.3s;
+}
+
+.footer_links a:hover {
+  color: #0288d1;
+}
+
+.footer_signin {
+  flex: 1 1 250px;
+}
+
+.footer_signin h4 {
+  margin-bottom: 0.8rem;
+}
+
+.footer_signin form {
+  display: flex;
+  flex-direction: column;
+}
+
+.footer_signin input {
+  margin-bottom: 0.6rem;
+  padding: 0.5rem;
+  border: 1px solid #90caf9;
+  border-radius: 5px;
+}
+
+.footer_signin button {
+  background-color: #0288d1;
+  color: white;
+  border: none;
+  padding: 0.6rem;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: background 0.3s;
+  margin-bottom: 0.5rem;
+}
+
+.footer_signin button:hover {
+  background-color: #0277bd;
+}
+
+.footer_bottom {
+  background-color: rgba(255, 255, 255, 0.8);
+  text-align: center;
+  padding: 1rem;
+  font-size: 0.9rem;
+  margin-top: 2rem;
+  border-top: 1px solid #81d4fa;
+}
+
+@media (max-width: 600px) {
+  .footer_container {
+    flex-direction: column;
+    text-align: center;
+  }
+  .social_icons a {
+    margin: 0 0.5rem;
+  }
+}
+
+@media (max-width: 1024px) {
+  .footer-top {
+    flex-direction: column;
+    text-align: center;
+  }
+  .footer-signin form {
+    align-items: center;
+  }
+  .footer-signin input,
+  .footer-signin button {
+    width: 80%;
+  }
+}

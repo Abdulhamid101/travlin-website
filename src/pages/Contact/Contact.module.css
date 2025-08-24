@@ -1,0 +1,89 @@
+.contact_page {
+  font-family: Arial, sans-serif;
+  color: #333;
+}
+
+.contact_hero {
+  background: url("https://source.unsplash.com/1600x600/?travel,beach") center/cover no-repeat;
+  color: white;
+  text-align: center;
+  padding: 80px 20px;
+}
+
+.contact_hero h1 {
+  font-size: 3rem;
+  margin-bottom: 10px;
+}
+
+.contact_hero p {
+  font-size: 1.2rem;
+}
+
+.contact_container {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  padding: 50px 10%;
+  gap: 40px;
+}
+
+.contact_info {
+  flex: 1;
+  min-width: 250px;
+}
+
+.contact_info h2 {
+  margin-bottom: 20px;
+}
+
+.social_links a {
+  margin-right: 15px;
+  font-size: 1.5rem;
+  color: #0077b6;
+  text-decoration: none;
+}
+
+.social_links a:hover {
+  color: #023e8a;
+}
+
+.contact_form {
+  flex: 1;
+  min-width: 300px;
+}
+
+.contact_form h2 {
+  margin-bottom: 20px;
+}
+
+.contact_form form {
+  display: flex;
+  flex-direction: column;
+}
+
+.contact_form input,
+.contact_form textarea {
+  margin-bottom: 15px;
+  padding: 12px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+}
+
+.contact_form button {
+  background: #42a7c3;
+  color: white;
+  border: none;
+  padding: 12px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 1rem;
+  transition: 0.3s;
+}
+
+.contact_form button:hover {
+  background: #2e6372;
+}
+
+.map_section {
+  margin-top: 50px;
+}

@@ -1,0 +1,106 @@
+.about_container {
+  font-family: "Segoe UI", sans-serif;
+  color: #333;
+  line-height: 1.6;
+}
+.about_hero {
+  text-align: center;
+  padding: 80px 20px;
+  background: linear-gradient(rgba(0,0,0,0.4), rgba(0,0,0,0.6)),
+              url("https://images.unsplash.com/photo-1507525428034-b723cf961d3e") center/cover;
+  color: #fff;
+}
+.about_hero h1 {
+  font-size: 3rem;
+}
+.about_hero span {
+  color: #ffdd57;
+}
+.about_hero p {
+  font-size: 1.2rem;
+  margin-top: 10px;
+}
+.about_story {
+  display: flex;
+  align-items: center;
+  padding: 60px 10%;
+  gap: 40px;
+}
+.story_text {
+  flex: 1;
+}
+.story_image img {
+  width: 100%;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+}
+.about_mission {
+  text-align: center;
+  padding: 60px 20px;
+  background: #f9f9f9;
+}
+.about_mission h2 {
+  margin-bottom: 15px;
+}
+
+.about_values {
+  padding: 60px 10%;
+}
+.values_grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 20px;
+}
+.value_card {
+  padding: 20px;
+  background: #fff;
+  border-radius: 12px;
+  box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+  transition: transform 0.2s;
+}
+.value_card:hover {
+  transform: translateY(-5px);
+}
+
+.about_team {
+  text-align: center;
+  padding: 60px 10%;
+  background: #f1f8ff;
+}
+.team_grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 30px;
+  margin-top: 30px;
+}
+.team_member {
+  background: #fff;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 3px 12px rgba(0,0,0,0.1);
+}
+.team_member img {
+  width: 100px;
+  height: 100px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+.team_member h3 {
+  margin-top: 15px;
+}
+
+@media (max-width: 768px) {
+  .about-intro {
+    flex-direction: column;
+    text-align: center;
+  }
+  .about-hero h1 {
+    font-size: 2rem;
+  }
+  .about-hero p {
+    font-size: 1rem;
+  }
+  .about_story{
+    flex-direction: column;
+  }
+}

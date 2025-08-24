@@ -1,0 +1,17 @@
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: poppins;
+  padding: 1rem 3rem;
+  background: linear-gradient(135deg, #b5d7f5, #f9fafa);
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+}
+
+section {
+  margin-bottom: 4rem;
+}

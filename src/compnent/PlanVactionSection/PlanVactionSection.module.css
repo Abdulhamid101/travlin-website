@@ -1,0 +1,21 @@
+.fourth_section_top {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  text-align: center;
+}
+
+.fourth_section_top h2 {
+  font-size: 40px;
+}
+
+.fourth_section_top p {
+  color: gray;
+}
+
+
+@media (max-width: 1024px){
+   .fourth_image img {
+    max-width: 100%;
+  }
+}
